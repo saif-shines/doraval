@@ -10,6 +10,5 @@ export default defineMeta({
     "skills",
     "pocket-agents",
     "apply-and-watch",
-    "connect",
   ],
 });
