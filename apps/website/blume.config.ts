@@ -31,6 +31,7 @@ export default defineConfig({
         "/get-started/skills",
         "/get-started/pocket-agents",
         "/get-started/apply-and-watch",
+        "/get-started/connect",
         { label: "Inspect traces", href: "/inspect-traces" },
         {
           label: "Integrations",

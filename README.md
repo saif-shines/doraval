@@ -98,9 +98,12 @@ dora harness list            # Runtime watch: hermes cron list, hermes cron runs
 dora harness rm <slug>       # stop the job, then delete the folder
 dora harness open <slug>     # open the routine folder
 dora config setup
+dora probe --yes             # hello / ack with doraval.dev
 dora --help                  # first loop
 dora --help --json           # live map
 ```
+
+Log in at [doraval.dev/account](https://doraval.dev/account), mint a key, then `dora config set identity.api_key <token> --yes` before `dora probe --yes`. Walkthrough: [Connect the CLI](https://doraval.dev/get-started/connect/).
 
 More: [doraval.dev/commands](https://doraval.dev/commands/).
 
